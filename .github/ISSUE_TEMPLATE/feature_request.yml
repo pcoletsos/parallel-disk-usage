@@ -1,0 +1,48 @@
+name: Feature request
+description: Propose a new capability or UX improvement.
+title: "[Feature]: "
+labels:
+  - enhancement
+  - needs-triage
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What user pain does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe behavior, flags, output changes, and examples.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - CLI behavior
+        - Library API
+        - JSON input/output mode
+        - CI/Release tooling
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submit checklist
+      options:
+        - label: I checked existing issues and discussions.
+          required: true
+        - label: This request is compatible with the upstream project direction, or I documented why the fork should diverge.
+          required: true
+

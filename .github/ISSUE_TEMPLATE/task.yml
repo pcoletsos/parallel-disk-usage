@@ -1,0 +1,41 @@
+name: Maintenance task
+description: Track CI, dependency, docs, and repository operations work.
+title: "[Task]: "
+labels:
+  - chore
+  - needs-triage
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Task summary
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - CI
+        - Dependencies
+        - Documentation
+        - Benchmarks
+        - Release process
+        - Repository settings
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Definition of done
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        Ensure a milestone is assigned. Use **Backlog** if no current milestone applies.
+

@@ -8,6 +8,13 @@
 
 Highly parallelized, blazing fast directory tree analyzer.
 
+## Contribution workflow
+
+GitHub is the live source of truth for issues, milestones, pull requests, and CI/release status.
+If repository markdown and GitHub metadata diverge, GitHub wins.
+
+Use [CONTRIBUTING.md](./CONTRIBUTING.md) for the canonical branch, issue, milestone, and validation workflow.
+
 ## Description
 
 `pdu` is a CLI program that renders a graphical chart for disk usages of files and directories, it is an alternative to [`dust`](https://github.com/bootandy/dust) and [`dutree`](https://github.com/nachoparker/dutree).
