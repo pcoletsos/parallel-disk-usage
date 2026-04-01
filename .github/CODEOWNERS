@@ -1,0 +1,10 @@
+# Keep ownership lightweight for a small fork.
+* @pcoletsos
+
+# Contribution operating system and automation
+/CONTRIBUTING.md @pcoletsos
+/AGENTS.md @pcoletsos
+/CLAUDE.md @pcoletsos
+/GEMINI.md @pcoletsos
+/.github/ @pcoletsos
+

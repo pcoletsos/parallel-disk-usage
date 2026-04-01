@@ -1,0 +1,23 @@
+name: Contribution Guardrails
+
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+
+jobs:
+  contribution_guardrails:
+    name: Contribution Guardrails
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Validate contribution operating-system files
+        run: python .github/scripts/validate_contribution_guardrails.py
+
